@@ -12,3 +12,5 @@ voices/
 *.pth
 # Erzeugte Testaufnahmen und Sitzungsprotokolle (können echte Antworten enthalten)
 data/
+# Termindatei des Prototyps (enthält Namen von Anrufenden)
+archive/termin/appointments.*

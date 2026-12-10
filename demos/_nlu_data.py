@@ -141,7 +141,7 @@ def xy(data):
 
 # ---------------------------------------------------------------- Regex-Baseline (Prototyp)
 
-_TERMIN = Path(__file__).resolve().parents[2] / "archive" / "termin"
+_TERMIN = Path(__file__).resolve().parents[1] / "archive" / "termin"
 _MAP = {"cancel_appointment": "cancel", "reschedule_appointment": "reschedule",
         "book_appointment": "book", "lab_result_inquiry": "lab", "goodbye": "goodbye"}
 _PRIO = ["cancel", "reschedule", "book", "lab", "goodbye"]   # wie im DialogManager des Prototyps

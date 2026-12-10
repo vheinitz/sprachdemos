@@ -7,9 +7,6 @@
 #
 # Systempakete (Debian/Ubuntu):
 #   sudo apt install python3-venv python3-tk libportaudio2 cmake g++
-#
-# Nicht im Repositorium: der ältere Prototyp archive/termin. Ohne ihn laufen die Demos
-# a8_termin_prototyp und k_hybrid nicht, und in k_nlu_vergleich erkennt die Regex-Zeile nichts.
 set -euo pipefail
 cd "$(dirname "$0")"
 
@@ -18,7 +15,7 @@ case "${1:-}" in
     "") ;;
     --basis) MODELLE=basis ;;
     --ohne-modelle) MODELLE= ;;
-    *) sed -n '2,13s/^# \{0,1\}//p' "$0"; [[ "$1" == -h || "$1" == --help ]] && exit 0 || exit 2 ;;
+    *) sed -n '2,9s/^# \{0,1\}//p' "$0"; [[ "$1" == -h || "$1" == --help ]] && exit 0 || exit 2 ;;
 esac
 
 PY=.venv/bin/python
