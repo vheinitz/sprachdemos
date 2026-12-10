@@ -1,0 +1,16 @@
+# Direkte Abhängigkeiten, Stand der getesteten venv (Python 3.12, Linux x86_64, CPU).
+# torch und llama-cpp-python installiert install.sh gesondert (CPU-Index bzw. Quelltext-Build).
+faster-whisper==1.2.1
+av==14.2.0              # faster-whisper 1.2.1 braucht PyAV < 15
+sounddevice==0.5.6
+piper-tts==1.9.0
+vosk==0.3.41
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.9.1
+opensmile==2.6.0
+fasttext-wheel==0.9.2
+transformers==5.27.0
+sentence-transformers==6.3.0
+setfit==1.2.0
+huggingface_hub==2.6.0

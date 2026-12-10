@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.pyc
+# Modelle und Trainingsstände – werden geladen (download_models.py) bzw. beim Training erzeugt
+checkpoints/
+voices/
+*.onnx
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.pth
+# Erzeugte Testaufnahmen und Sitzungsprotokolle (können echte Antworten enthalten)
+data/
